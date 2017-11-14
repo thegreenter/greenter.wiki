@@ -9,5 +9,5 @@ Instalar greenter utilizando composer
 ```bash
 composer require greenter/greenter
 ```
-
-
+## Ejemplos
+- [Generar una Factura Electrónica](../generar-factura)
