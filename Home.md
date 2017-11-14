@@ -10,4 +10,4 @@ Instalar greenter utilizando composer
 composer require greenter/greenter
 ```
 ### Ejemplos
-- [Generar una Factura Electrónica](../generar-factura)
+- [Generar una Factura Electrónica](https://github.com/giansalex/greenter/wiki/generar-factura)
