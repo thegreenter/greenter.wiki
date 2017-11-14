@@ -9,5 +9,8 @@ Instalar greenter utilizando composer
 ```bash
 composer require greenter/greenter
 ```
-### Ejemplos
+### Proyecto de Ejemplo.
+- [Greenter Samples](https://github.com/giansalex/greenter-sample)
+
+### Ejemplo de envio
 - [Generar una Factura Electrónica](https://github.com/giansalex/greenter/wiki/generar-factura)
